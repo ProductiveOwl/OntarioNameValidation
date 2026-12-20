@@ -1,0 +1,75 @@
+﻿province,alias,official_city,notes
+Ontario,The Cranberry Capital of Ontario,Bala,"Single Ontario entry on the source page; Bala is a community, not necessarily a CITY-coded record in the user's dataset."
+Ontario,Bramladesh,Brampton,"The article says this nickname was applied to Bramalea, now within Brampton."
+Ontario,Browntown,Brampton,Nickname associated with Brampton's South Asian community.
+Ontario,Flower City,Brampton,
+Ontario,B-Town,Brampton,Described as a pop-culture reference commonly used by locals.
+Ontario,Bell City,Brantford,
+Ontario,The Telephone City,Brantford,
+Ontario,The Maple City,Chatham,
+Ontario,The Classic Car Capital of Canada,Chatham,
+Ontario,The Creative Capital of Canada,Cambridge,"The page attributes this to the Region of Waterloo and lists Cambridge, Kitchener, and Waterloo; do not auto-map to one city."
+Ontario,Ice Fishing Capital of North America,Georgina,
+Ontario,The Royal City,Guelph,
+Ontario,Ambitious City,Hamilton,"The article describes it as an early, originally patronising nickname."
+Ontario,The Hammer,Hamilton,
+Ontario,Steeltown,Hamilton,
+Ontario,Tony Creek,Hamilton,"Refers to the Stoney Creek area, which is part of Hamilton."
+Ontario,The Limestone City,Kingston,
+Ontario,Ktown,Kingston,
+Ontario,K-town,Kitchener,Keep separate from Kingston's Ktown; punctuation and capitalization can otherwise collide after normalization.
+Ontario,K-Dub,Kitchener,Used collectively for Kitchener and Waterloo; cannot uniquely identify one city.
+Ontario,The Tomato Capital of Canada,Leamington,
+Ontario,The Forest City,London,
+Ontario,Canada's High-Tech Capital,Markham,
+Ontario,'Sauga,Mississauga,
+Ontario,Honeymoon Capital of the World,Niagara Falls,
+Ontario,Gateway to the North,North Bay,"The page notes Edmonton, Alberta also uses this title; Ontario-only context points to North Bay, but it is not globally unique."
+Ontario,Gateway City,North Bay,
+Ontario,Smoothie Capital of the World,North Bay,
+Ontario,The Bay,North Bay,Potentially ambiguous outside Ontario; scoped to this Ontario list.
+Ontario,Canada's Motor City,Oshawa,
+Ontario,The 'Shwa,Oshawa,
+Ontario,Bytown,Ottawa,Ottawa's official name before 1855; still used as a nickname.
+Ontario,The 613,Ottawa,"Area code for eastern Ontario, including Ottawa; regional rather than city-exclusive."
+Ontario,The 343,Ottawa,"Area code for eastern Ontario, including Ottawa; regional rather than city-exclusive."
+Ontario,OTT,Ottawa,
+Ontario,YOW,Ottawa,IATA code for Ottawa Macdonald-Cartier International Airport.
+Ontario,Capital City,Ottawa,
+Ontario,The Government City,Ottawa,
+Ontario,O-Town,Ottawa,
+Ontario,The City that Fun Forgot,Ottawa,Described as sarcastic usage by Ottawa residents.
+Ontario,The Sunshine City,Orillia,
+Ontario,Chicago North,Owen Sound,
+Ontario,Corkscrew City,Owen Sound,
+Ontario,Little Liverpool,Owen Sound,
+Ontario,The Scenic City,Owen Sound,
+Ontario,Electric City,Peterborough,
+Ontario,Chemical Valley,Sarnia,
+Ontario,Imperial City,Sarnia,
+Ontario,Tunnel Town,Sarnia,
+Ontario,The Soo,Sault Ste. Marie,
+Ontario,St. Kitts,St. Catharines,
+Ontario,The Garden City,St. Catharines,
+Ontario,Railway City,St. Thomas,
+Ontario,Railway Capital of Canada,St. Thomas,
+Ontario,Festival City,Stratford,
+Ontario,The Classic City,Stratford,
+Ontario,Nickel Capital,Sudbury,
+Ontario,Nickel City,Sudbury,
+Ontario,City of Lakes,Sudbury,Generic nickname used by other places too; scoped to the Ontario entry.
+Ontario,Canada's Gateway to the West,Thunder Bay,"The page notes Winnipeg, Manitoba also claims this title."
+Ontario,Lakehead,Thunder Bay,
+Ontario,T-Bay,Thunder Bay,
+Ontario,Queen City,Toronto,
+Ontario,Hogtown,Toronto,
+Ontario,T.O.,Toronto,"Derived from Toronto, Ontario."
+Ontario,T-Dot,Toronto,
+Ontario,The Big Smoke,Toronto,
+Ontario,Toronto the Good,Toronto,"Sometimes used ironically today, according to the source page."
+Ontario,The 6ix,Toronto,Associated with Toronto's area codes and/or its six former districts.
+Ontario,Scarbs,Toronto,"Refers to Scarborough, which has been part of Toronto since 1998."
+Ontario,The 'Loo,Waterloo,
+Ontario,The Rose City,Welland,
+Ontario,Rose City,Windsor,Distinct spelling from Welland's 'The Rose City'; normalization may make these collide if articles are removed.
+Ontario,Automotive Capital of Canada,Windsor,

@@ -1,0 +1,13 @@
+services:
+  gis-app:
+    build: .
+    container_name: ev-map
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+    volumes:
+      - ./app.py:/app/app.py
